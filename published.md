@@ -3,3 +3,4 @@
 2026-12-26 | morning | why you can't tickle yourself (brain predicts own touch) | unknown | unknown | why-can't-you | question | https://www.youtube.com/watch?v=Fi2TYjAS_8A | Why Can't You Tickle Yourself? Your Brain Cheats #shorts #didyouknow #science
 # NOT PUBLISHED (duplicate topic of 2026-12-25 goosebumps): 2026-12-26 evening goosebumps/Harvard Cell 2020 nerve-stem-cell angle; upload throttled by Zapier, skipped.
 2026-12-27 | morning | honeybee waggle dance (angle=sun, duration=distance, 2005 Nature radar study) | inside-out | bf_emma | how-it-works | bold claim | https://www.youtube.com/watch?v=wZLZ2fHvpNM | Bees Give Directions With A Wiggle #shorts
+2026-12-27 | evening | Tambora 1815 eruption -> Karl Drais running machine / bicycle (40 miles in 4 hours; famine 'may have been one reason') | paper-atlas | bm_fable | surprising true story | nobody-tells-you | https://www.youtube.com/watch?v=BeS44lhIT7k | Nobody Tells You a Volcano Helped Invent the Bike #shorts
